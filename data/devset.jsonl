@@ -1,0 +1,3 @@
+{"question": "What is the primary goal of Project Orion?", "ground_truth_answer": "Project Orion's core objective is to build a self-optimizing RAG pipeline that dynamically routes queries to optimal LLMs based on cost, latency, and complexity."}
+{"question": "What is the accuracy target according to the north-star KPIs?", "ground_truth_answer": "The accuracy target is greater than or equal to 90%, measured by human evaluation or a golden set."}
+{"question": "What is the maximum cost per query defined in the KPIs?", "ground_truth_answer": "The cost per query should be less than or equal to $0.05 at parity accuracy versus the baseline."}

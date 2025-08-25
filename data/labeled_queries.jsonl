@@ -1,0 +1,12 @@
+{"query": "What is RAG?", "complexity": "simple"}
+{"query": "Which vector DB is used?", "complexity": "simple"}
+{"query": "What is the token limit for Groq?", "complexity": "simple"}
+{"query": "What is the core objective of Orion?", "complexity": "medium"}
+{"query": "How does the smart routing engine work?", "complexity": "medium"}
+{"query": "Summarize the project's tech stack.", "complexity": "medium"}
+{"query": "Explain the multi-agent debate system in detail.", "complexity": "complex"}
+{"query": "Compare the cost-saving benefits of the Orion router to a pure GPT-4 solution.", "complexity": "complex"}
+{"query": "What are the key differentiators of this project?", "complexity": "complex"}
+{"query": "Provide a detailed analysis of the north-star KPIs and their implications for deployment.", "complexity": "critical"}
+{"query": "What are the potential compliance risks and how does the architecture mitigate them?", "complexity": "critical"}
+{"query": "Describe the auto-fine-tuning trigger mechanism and its feedback loop.", "complexity": "critical"}
